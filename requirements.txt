@@ -1,0 +1,33 @@
+# Zar - voice assistant for Windows
+# The brain (Claude Haiku 5.5)
+anthropic>=1.0
+python-dotenv
+
+# Microphone, noise filter, voice check, speech-to-text
+sounddevice
+numpy
+silero-vad
+speechbrain
+faster-whisper
+
+# Voice replies
+edge-tts
+miniaudio
+pyttsx3
+
+# On/off controls
+pystray
+pillow
+keyboard
+
+# Controlling the PC
+pyautogui
+pywinauto
+pycaw
+comtypes
+psutil
+pyperclip
+send2trash
+playwright
+openai
+piper-tts
